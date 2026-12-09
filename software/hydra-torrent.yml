@@ -1,0 +1,13 @@
+name: Hydra Torrent
+website_url: https://delctrlalt33.github.io/hydra-torrent/
+source_code_url: https://github.com/DelCtrlAlt33/hydra-torrent
+description: Torrent client for your media server with built-in WireGuard VPN and kill switch. Searches through Jackett and organizes downloads into Plex or Jellyfin (alternative to qBittorrent, Radarr and Sonarr).
+licenses:
+  - MIT
+platforms:
+  - Python
+  - Docker
+tags:
+  - File Transfer - Peer-to-peer Filesharing
+  - Media Management
+icon_url: https://raw.githubusercontent.com/DelCtrlAlt33/hydra-torrent/main/static/logo.png
